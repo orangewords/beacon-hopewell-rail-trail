@@ -1,6 +1,6 @@
 {
-  "content_hash": "b6b979f36db9430fb79482dbcf9d3dad15ca476615e21aa9e8ba3fa5b5b00949",
-  "page_text": "Meeting Portal - Town of Fishkill, New York\n\u00abBack to Main Site\nWelcome\nMeetings\nBrowse\nMedia\nNotices\nBoards+\nLog in\n|\nHelp\nMeeting Group\nAll Meeting Groups\nPlanning Board\nTown Board\nZoning Board of Appeals\nPrint This Page\nWelcome to the On-Demand Meeting Portal for the\nTown of Fishkill, New York\n; your source for meeting agendas, detailed agenda packets, minutes, and videos.\nAgendas and minutes will open as PDF files when you select their links by meeting date.  Clicking on the meeting date will bring you to an outline view for that meeting that will also contain the links to those same PDF files as well as links to PDF files of individual meeting documents and attachments.\nUpcoming Meetings\nFull Calendar\nRSS\nDecember, 2026\nDec 10, 2026 7:00 PM\nAgenda\nAgenda Packet\nMinutes\nMinutes Packet\nVideo\nPlanning Board - Regular Meeting\nDec 15, 2026 7:00 PM\nCancelled\nZoning Board of Appeals - Regular Meeting\nDec 16, 2026 7:00 PM\nCancelled\nTown Board - Regular Meeting\nJanuary, 2027\nJan 6, 2027 7:00 PM\nAgenda\nAgenda Packet\nMinutes\nMinutes Packet\nVideo\nTown Board - Annual Organization Meeting\nSee more . . .\nPast Meetings\nFull Calendar\nRSS\nDecember, 2026\nDec 2, 2026 7:00 PM\nAgenda\nAgenda Packet\nMinutes\nMinutes Packet\nVideo\nTown Board - Regular Meeting\nNovember, 2026\nNov 18, 2026 7:00 PM\nAgenda\nAgenda Packet\nMinutes\nMinutes Packet\nVideo\nTown Board - Regular Meeting\nNov 17, 2026 7:00 PM\nCancelled\nZoning Board of Appeals - Regular Meeting\nNov 12, 2026 7:00 PM\nAgenda\nAgenda Packet\nMinutes\nMinutes Packet\nVideo\nPlanning Board - Regular Meeting\nSee more . . .\nPowered by\nGranicus\nLegislative Files\nLegal Notices\nSome other Sort of Thing",
+  "content_hash": "62e52a79a0201a1f4bb7bfa9b3e9c751dde13f124eac742856049b6047f3adaf",
+  "page_text": "Meeting Portal - Town of Fishkill, New York\n\u00abBack to Main Site\nWelcome\nMeetings\nBrowse\nMedia\nNotices\nBoards+\nLog in\n|\nHelp\nMeeting Group\nAll Meeting Groups\nPlanning Board\nTown Board\nZoning Board of Appeals\nPrint This Page\nWelcome to the On-Demand Meeting Portal for the\nTown of Fishkill, New York\n; your source for meeting agendas, detailed agenda packets, minutes, and videos.\nAgendas and minutes will open as PDF files when you select their links by meeting date.  Clicking on the meeting date will bring you to an outline view for that meeting that will also contain the links to those same PDF files as well as links to PDF files of individual meeting documents and attachments.\nUpcoming Meetings\nFull Calendar\nRSS\nDecember, 2026\nDec 15, 2026 7:00 PM\nCancelled\nZoning Board of Appeals - Regular Meeting\nDec 16, 2026 7:00 PM\nCancelled\nTown Board - Regular Meeting\nJanuary, 2027\nJan 6, 2027 7:00 PM\nAgenda\nAgenda Packet\nMinutes\nMinutes Packet\nVideo\nTown Board - Annual Organization Meeting\nSee more . . .\nPast Meetings\nFull Calendar\nRSS\nDecember, 2026\nDec 10, 2026 7:00 PM\nAgenda\nAgenda Packet\nMinutes\nMinutes Packet\nVideo\nPlanning Board - Regular Meeting\nDec 2, 2026 7:00 PM\nAgenda\nAgenda Packet\nMinutes\nMinutes Packet\nVideo\nTown Board - Regular Meeting\nNovember, 2026\nNov 18, 2026 7:00 PM\nAgenda\nAgenda Packet\nMinutes\nMinutes Packet\nVideo\nTown Board - Regular Meeting\nNov 17, 2026 7:00 PM\nCancelled\nZoning Board of Appeals - Regular Meeting\nSee more . . .\nPowered by\nGranicus\nLegislative Files\nLegal Notices\nSome other Sort of Thing",
   "links": [
     {
       "url": "https://fishkilltownny.iqm2.com/Citizens/calendar.aspx",
@@ -10,21 +10,6 @@
     {
       "url": "https://fishkilltownny.iqm2.com/Citizens/Board",
       "text": "Boards+",
-      "is_document": false
-    },
-    {
-      "url": "https://fishkilltownny.iqm2.com/Citizens/Detail_Meeting.aspx?ID=1924",
-      "text": "Dec 10, 2026 7:00 PM",
-      "is_document": false
-    },
-    {
-      "url": "https://fishkilltownny.iqm2.com/Citizens/FileOpen.aspx?Type=14&ID=1873&Inline=True",
-      "text": "Agenda",
-      "is_document": false
-    },
-    {
-      "url": "https://fishkilltownny.iqm2.com/Citizens/FileOpen.aspx?Type=1&ID=1873&Inline=True",
-      "text": "Agenda Packet",
       "is_document": false
     },
     {
@@ -40,6 +25,21 @@
     {
       "url": "https://fishkilltownny.iqm2.com/Citizens/Detail_Meeting.aspx?ID=1962",
       "text": "Jan 6, 2027 7:00 PM",
+      "is_document": false
+    },
+    {
+      "url": "https://fishkilltownny.iqm2.com/Citizens/Detail_Meeting.aspx?ID=1924",
+      "text": "Dec 10, 2026 7:00 PM",
+      "is_document": false
+    },
+    {
+      "url": "https://fishkilltownny.iqm2.com/Citizens/FileOpen.aspx?Type=14&ID=1873&Inline=True",
+      "text": "Agenda",
+      "is_document": false
+    },
+    {
+      "url": "https://fishkilltownny.iqm2.com/Citizens/FileOpen.aspx?Type=1&ID=1873&Inline=True",
+      "text": "Agenda Packet",
       "is_document": false
     },
     {
@@ -86,24 +86,9 @@
       "url": "https://fishkilltownny.iqm2.com/Citizens/Detail_Meeting.aspx?ID=1935",
       "text": "Nov 17, 2026 7:00 PM",
       "is_document": false
-    },
-    {
-      "url": "https://fishkilltownny.iqm2.com/Citizens/Detail_Meeting.aspx?ID=1923",
-      "text": "Nov 12, 2026 7:00 PM",
-      "is_document": false
-    },
-    {
-      "url": "https://fishkilltownny.iqm2.com/Citizens/FileOpen.aspx?Type=14&ID=1870&Inline=True",
-      "text": "Agenda",
-      "is_document": false
-    },
-    {
-      "url": "https://fishkilltownny.iqm2.com/Citizens/FileOpen.aspx?Type=1&ID=1870&Inline=True",
-      "text": "Agenda Packet",
-      "is_document": false
     }
   ],
   "searched_docs": [],
-  "last_checked": "2026-12-10T03:54:05.761206+00:00",
+  "last_checked": "2026-12-11T06:22:05.846680+00:00",
   "url": "https://fishkilltownny.iqm2.com/Citizens/default.aspx"
 }
