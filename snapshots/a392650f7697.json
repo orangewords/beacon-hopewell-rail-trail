@@ -18,6 +18,16 @@
       "is_document": false
     },
     {
+      "url": "https://fishkilltownny.iqm2.com/Citizens/FileOpen.aspx?Type=14&ID=1875&Inline=True",
+      "text": "Agenda",
+      "is_document": false
+    },
+    {
+      "url": "https://fishkilltownny.iqm2.com/Citizens/FileOpen.aspx?Type=1&ID=1875&Inline=True",
+      "text": "Agenda Packet",
+      "is_document": false
+    },
+    {
       "url": "https://fishkilltownny.iqm2.com/Citizens/Detail_Meeting.aspx?ID=1938",
       "text": "Jan 14, 2027 7:00 PM",
       "is_document": false
@@ -71,9 +81,19 @@
       "url": "https://fishkilltownny.iqm2.com/Citizens/FileOpen.aspx?Type=1&ID=1874&Inline=True",
       "text": "Agenda Packet",
       "is_document": false
+    },
+    {
+      "url": "https://fishkilltownny.iqm2.com/Citizens/FileOpen.aspx?Type=15&ID=2024&Inline=True",
+      "text": "Minutes",
+      "is_document": false
+    },
+    {
+      "url": "https://fishkilltownny.iqm2.com/Citizens/FileOpen.aspx?Type=12&ID=2024&Inline=True",
+      "text": "Minutes Packet",
+      "is_document": false
     }
   ],
   "searched_docs": [],
-  "last_checked": "2026-12-30T23:30:54.436273+00:00",
+  "last_checked": "2026-12-31T20:23:16.609427+00:00",
   "url": "https://fishkilltownny.iqm2.com/Citizens/default.aspx"
 }
